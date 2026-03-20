@@ -1,0 +1,7 @@
+{
+  "prompt": "A single-frame editorial conceptual artwork based on real climate data, styled like the opening image of a long-form magazine story. Show a long horizontal archive of hundreds of thin annual paper records or file tabs stretching from left to right across the frame, clearly readable as a timeline of many years. On the far left, the records are pale, cool, dusty white and gray, flat and orderly. Moving gradually to the right, each successive section becomes more warped, browned, curled, heat-stressed, ember-lit, and smoke-stained, until the far-right edge erupts into towering flame, ash, and heat shimmer. The transition must be gradual and unmistakable, so the viewer feels that time itself is heating up. The rightmost recent years should visually dominate as catastrophic fire. Minimal background, museum-quality editorial composition, negative space, tactile paper texture, conceptual installation art, restrained but devastating, cinematic lighting. No charts, no axes, no legend, no numbers, no text, no infographic, no globe, no thermometer, no polar bears, no collage, no multiple panels, no book, no newspaper stack.",
+  "model": "DALL·E 3",
+  "dataset_name": "NASA GISS Surface Temperature Analysis (GISTEMP) annual global temperature anomalies",
+  "dataset_url": "https://data.giss.nasa.gov/gistemp/",
+  "insight": "The hottest years are overwhelmingly concentrated in the most recent decade, making global warming feel immediate rather than historical."
+}
